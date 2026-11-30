@@ -140,3 +140,43 @@ Am Anfang war es etwas schwierig zu verstehen, welche Bedingung bei welcher Meng
 **Was nehme ich mit?**
 
 Ich habe gelernt, wie man mit `if`, `else if` und `else` Entscheidungen in C# programmiert. Ausserdem weiss ich jetzt, wie man Eingaben überprüft und wie ein Programm auf ungültige Werte reagieren kann. Ich habe auch gelernt, dass man ein Programm mit verschiedenen Fällen testen muss, damit es zuverlässig funktioniert.
+
+## Lerneinheit 7 – Schleifen Schritt für Schritt
+
+**Datum:** 16.11.2026
+
+In dieser Lerneinheit haben wir die verschiedenen Schleifen in C# kennengelernt. Wir haben mit `for`, `while` und `do while` gearbeitet und gelernt, wie man Wiederholungen programmiert.
+
+Wir haben Zahlenreihen und Countdowns erstellt, Trace-Tabellen ausgefüllt und verschiedene Eingaben getestet. Ausserdem haben wir Fehler in Schleifen gesucht und verbessert.
+
+**Was ist mir gut gelungen?**
+
+Ich konnte die verschiedenen Schleifen ausprobieren und einfache Aufgaben damit lösen.
+
+**Was war schwierig?**
+
+Es war manchmal schwierig, die Bedingungen richtig zu setzen und zu verstehen, wann eine Schleife aufhört.
+
+**Was nehme ich mit?**
+
+Ich habe gelernt, wann man `for`, `while` und `do while` verwendet und wie man Wiederholungen in C# programmiert.
+
+## Lerneinheit 8 – KN1 und Mensa-Erweiterung
+
+**Datum:** 30.11.2026
+
+In dieser Lerneinheit haben wir zuerst den KN1 zu Git, PAP und C# geschrieben. Danach haben wir unser Mensa-Programm aus LS6 erweitert.
+
+Wir haben eine `do while`-Schleife eingebaut, damit ungültige Mengen erneut abgefragt werden. Zusätzlich haben wir eine `for`-Schleife verwendet, um für jede bestellte Einheit ein nummeriertes Etikett auszugeben.
+
+**Was ist mir gut gelungen?**
+
+Ich konnte die neuen Schleifen in mein Mensa-Programm einbauen und die Rabattberechnung beibehalten.
+
+**Was war schwierig?**
+
+Am Anfang war es etwas schwierig, die Schleifen richtig einzubauen und die Bedingungen zu verstehen.
+
+**Was nehme ich mit?**
+
+Ich habe gelernt, wie man mit `do while` Eingaben wiederholt und mit `for` mehrere Ausgaben erstellt.
