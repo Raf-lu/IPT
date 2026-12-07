@@ -180,3 +180,20 @@ Am Anfang war es etwas schwierig, die Schleifen richtig einzubauen und die Bedin
 **Was nehme ich mit?**
 
 Ich habe gelernt, wie man mit `do while` Eingaben wiederholt und mit `for` mehrere Ausgaben erstellt.
+
+## Lerneinheit 9 – Mensa-Erweiterung fertigstellen und testen
+**Datum:** 07.12.2026
+
+In dieser Lerneinheit haben wir unser Mensa-Programm fertiggestellt. Wir haben die do while-Schleife verwendet, damit ungültige Mengen erneut abgefragt werden. Ausserdem haben wir die for-Schleife verbessert, damit für jede bestellte Einheit ein Etikett ausgegeben wird. Wir haben auch verschiedene Tests gemacht und überprüft, ob die Preise, Rabatte und Etiketten richtig ausgegeben werden.
+
+**Was ist mir gut gelungen?**
+
+Ich konnte die Schleifen in mein Programm einbauen und die Aufgaben lösen. Auch die Tests haben gut funktioniert.
+
+**Was war schwierig?**
+
+Es war manchmal schwierig, die richtigen Bedingungen für die Schleifen zu setzen und zu verstehen, wann sie aufhören.
+
+**Was nehme ich mit?**
+
+Ich habe gelernt, wie man Schleifen richtig verwendet und Fehler mit Tests und Trace-Tabellen findet. Ausserdem weiss ich jetzt, wie wichtig es ist, ein Programm zu überprüfen, damit alles richtig funktioniert.
