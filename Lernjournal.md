@@ -197,3 +197,24 @@ Es war manchmal schwierig, die richtigen Bedingungen für die Schleifen zu setze
 **Was nehme ich mit?**
 
 Ich habe gelernt, wie man Schleifen richtig verwendet und Fehler mit Tests und Trace-Tabellen findet. Ausserdem weiss ich jetzt, wie wichtig es ist, ein Programm zu überprüfen, damit alles richtig funktioniert.
+
+Lerneinheit LS10 – Debugging-Labor Bibliotheksabrechnung
+**Datum:** 27.12.2026
+
+In der Lerneinheit LS10 haben wir mit einem C#-Programm zur Bibliotheksabrechnung gearbeitet. Dabei ging es darum, Fehler im Programm zu finden und zu korrigieren.
+
+Zuerst haben wir den vorhandenen Code angeschaut und überlegt, was daran falsch sein könnte. Danach haben wir verschiedene Testfälle gemacht, zum Beispiel mit 0, 7, 8 und 28 Ausleihtagen. Mit dem Debugger in Visual Studio konnten wir das Programm Schritt für Schritt ausführen und die Werte der Variablen beobachten.
+
+Dabei haben wir mehrere Fehler gefunden. Zum Beispiel wurden 0 Ausleihtage nicht als ungültig erkannt. Ausserdem wurde die Gebühr falsch berechnet und der maximale Betrag war falsch eingestellt. Danach haben wir den Code verbessert und die Testfälle nochmals überprüft.
+
+**Was ist mir gut gelungen?**
+
+Ich konnte die Fehler im Programm finden und verstehen, warum die Berechnung nicht richtig funktioniert hat. Auch das Testen mit verschiedenen Zahlen hat gut geklappt.
+
+**Was war schwierig?**
+
+Es war manchmal schwierig, die Fehler im Code zu erkennen. Besonders das Arbeiten mit dem Debugger und das Beobachten der Variablen brauchte etwas Übung.
+
+**Was nehme ich mit?**
+
+Ich habe gelernt, wie man ein Programm systematisch testet und Fehler mit dem Debugger findet. Ausserdem weiss ich jetzt, wie wichtig es ist, nach einer Korrektur alle Testfälle nochmals zu überprüfen.
